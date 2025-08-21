@@ -1,0 +1,10 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="11.278723">
+<testsuite name="login.spec.ts" timestamp="2025-08-20T23:24:21.651Z" hostname="chromium" tests="1" failures="0" skipped="0" time="10.19" errors="0">
+<testcase name="checkbox" classname="login.spec.ts" time="10.19">
+<system-out>
+<![CDATA[Enter email: yajingjiao@icloud.com
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
